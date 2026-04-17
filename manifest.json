@@ -1,0 +1,9 @@
+{
+  "id": "vault-blog-plugin",
+  "name": "Vault Blog Plugin",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Publish the current note to vault-blog-web.",
+  "author": "shaunx liu",
+  "isDesktopOnly": false
+}
